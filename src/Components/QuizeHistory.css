@@ -1,0 +1,16 @@
+.history-container{
+  display:flex;
+  flex-direction:column;
+}
+
+.history-container h2{
+  text-align:center;
+}
+
+.history-item{
+  background:#f1f1f1;
+  padding:12px;
+  border-radius:6px;
+  margin:6px 0;
+  border-left:4px solid #667eea;
+}

@@ -1,0 +1,36 @@
+.create-container{
+  display:flex;
+  flex-direction:column;
+}
+
+.create-container h2{
+  text-align:center;
+}
+
+.quiz-input{
+  padding:10px;
+  margin:8px 0;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+.option-input{
+  padding:10px;
+  margin:5px 0;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+.add-btn{
+  margin-top:10px;
+  padding:10px;
+  background:#28a745;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.add-btn:hover{
+  background:#218838;
+}
